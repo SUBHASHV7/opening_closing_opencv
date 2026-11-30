@@ -1,4 +1,4 @@
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/2f383fc8-ab75-42c4-85d3-7b98497c8bb7" /># Exp-10--IMPLEMENTATION-OF-OPENING-AND-CLOSING
+# Exp-10--IMPLEMENTATION-OF-OPENING-AND-CLOSING
 
 ## Name - SUBHASH V
 ## Register Number - 212224240163
