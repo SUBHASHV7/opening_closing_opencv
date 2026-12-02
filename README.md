@@ -82,7 +82,7 @@ plt.axis('off')
 ### Display the result of Closing
 
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/b3d531bc-6389-4bf8-9e6e-0a91919fd43f" />
-
+ 
 
 ## Result
 Thus the Opening and Closing operation is used in the image using python and OpenCV.
